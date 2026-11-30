@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "chatgpt-memory-kaisha", title: "ChatGPTの「メモリ」とは？会社で使うときにオン・オフを決める基準（AI導入・AIコンサルティング）", keys: ["chatgptのメモリ", "メモリをオン", "メモリをオフ", "一時チャット", "保存したメモリ"] },
   { slug: "claude-code-shanai-tool", title: "エンジニアがいない会社でもClaude Codeは使える？社内の小さな道具を作るときの頼み方と確かめ方（AI導入・AIコンサルティング）", keys: ["社内の小さな道具", "エンジニアがいない会社", "見本で確かめる", "計画モード", "集計や変換の道具"] },
   { slug: "chatgpt-shanai-kenshu", title: "社員にAIをどう教える？ChatGPTの社内研修を始める前に決める3つのこと（AI導入・AIコンサルティング）", keys: ["社内研修", "社員にaiを教える", "研修の題材", "質問窓口", "openai academy"] },
   { slug: "ai-donyu-kouka-hakarikata", title: "AI導入の効果はどう測る？ChatGPTを入れる前と後で比べる「時間と手間」の記録の取り方（AI導入・AIコンサルティング）", keys: ["効果を測る", "効果の測り方", "前と後で比べる", "記録の表", "手直しの手間"] },
