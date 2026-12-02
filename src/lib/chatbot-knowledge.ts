@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "gemini-task-kaisha", title: "Geminiの「タスク」とは？調べものや手続きを任せるときに、人が確認する場所の決め方（AI導入・AIコンサルティング）", keys: ["geminiのタスク", "geminiタスクとは", "仕事用アカウントでは使えない", "人が確認する場所", "タスクモードのオフ"] },
   { slug: "chatgpt-dot-kaisha", title: "ChatGPTの「dot（ドット）」とは？会話していない間も進めるAIエージェントを、会社で使う前に決めること（AI導入・AIコンサルティング）", keys: ["chatgptのdot", "dotとは", "常に動くai", "会話していない間", "画面を閉じても進む"] },
   { slug: "chatgpt-memory-kaisha", title: "ChatGPTの「メモリ」とは？会社で使うときにオン・オフを決める基準（AI導入・AIコンサルティング）", keys: ["chatgptのメモリ", "メモリをオン", "メモリをオフ", "一時チャット", "保存したメモリ"] },
   { slug: "claude-code-shanai-tool", title: "エンジニアがいない会社でもClaude Codeは使える？社内の小さな道具を作るときの頼み方と確かめ方（AI導入・AIコンサルティング）", keys: ["社内の小さな道具", "エンジニアがいない会社", "見本で確かめる", "計画モード", "集計や変換の道具"] },
