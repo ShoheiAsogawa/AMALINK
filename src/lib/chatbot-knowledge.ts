@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "mcp-tsunagu-maeni", title: "MCPとは？AIエージェントに社内の道具をつなぐ前に、経営者が決めておくこと（AI導入・AIコンサルティング）", keys: ["mcpとは", "mcpをつなぐ", "モデルコンテキストプロトコル", "社内の道具をつなぐ前", "aiに社内の道具をつなぐ"] },
   { slug: "chatgpt-work-cloud-browser", title: "ChatGPTの「エージェント」はどこへ？「Work」とクラウドブラウザで、ウェブの作業を任せる前に決めること（AI導入・AIコンサルティング）", keys: ["chatgptのwork", "クラウドブラウザ", "chatgptworkとは", "chatgptにウェブ操作を任せる", "ウェブ作業を任せる前"] },
   { slug: "claude-computer-use-kaisha", title: "Claudeが画面を見てパソコンを操作する「コンピュータユース」とは？会社で許可する前に確かめること（AI導入・AIコンサルティング）", keys: ["コンピュータユース", "computer use", "画面を操作", "claudeがパソコンを操作", "許可するアプリ"] },
   { slug: "gemini-task-kaisha", title: "Geminiの「タスク」とは？調べものや手続きを任せるときに、人が確認する場所の決め方（AI導入・AIコンサルティング）", keys: ["geminiのタスク", "geminiタスクとは", "仕事用アカウントでは使えない", "人が確認する場所", "タスクモードのオフ"] },
