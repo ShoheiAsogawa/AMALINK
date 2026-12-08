@@ -140,7 +140,7 @@ export default function AboutPage() {
                 <br />
                 体温のある仕事を。
               </h2>
-              <div className="space-y-6 font-serif text-base leading-loose text-slate-600 [word-break:keep-all] md:text-lg">
+              <div className="space-y-6 font-serif text-base leading-loose text-slate-600 [word-break:auto-phrase] md:text-lg">
                 <p>
                   {LEGAL_NAME}（アマリンク）は、奄美大島で生まれたデジタルクリエイティブチームです。
                 </p>
