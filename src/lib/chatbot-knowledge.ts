@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "claude-projects-heiko-shigoto", title: "Claudeの新しい「プロジェクト」とは？関連する仕事を一度に頼んで、並行して進める使い方（AI導入・AIコンサルティング）", keys: ["claudeのプロジェクト", "claude projects", "仕事ごとのスレッド", "関連する仕事を一度に", "仕事を並行して進める"] },
   { slug: "grok-bot-pages-tsukaikata", title: "Grok Botの「Pages」とは？いつも最新の数字が見られる画面を作る使い方（AI導入・AIコンサルティング）", keys: ["pagesとは", "ページズ", "いつも最新の数字", "最新の数字が見られる画面", "直したい場所にコメント"] },
   { slug: "gennai-kijun-ai-agent", title: "デジタル庁の「源内基準」とは？会社でAIエージェントを使うときに参考になる考え方（AI導入・AIコンサルティング）", keys: ["源内基準", "源内工房", "デジタル庁の業務支援ai", "政府職員向けの業務支援ai", "使う人と管理する人"] },
   { slug: "mcp-tsunagu-maeni", title: "MCPとは？AIエージェントに社内の道具をつなぐ前に、経営者が決めておくこと（AI導入・AIコンサルティング）", keys: ["mcpとは", "mcpをつなぐ", "モデルコンテキストプロトコル", "社内の道具をつなぐ前", "aiに社内の道具をつなぐ"] },
