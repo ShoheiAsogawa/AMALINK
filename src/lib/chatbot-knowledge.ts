@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "claude-duet-tsukaikata", title: "頼まなくても仕事を拾うAI「Claude Duet」とは？メールや予定から次の作業を進める使い方（AI導入・AIコンサルティング）", keys: ["duet", "デュエット", "先回りするai", "頼まなくても仕事を拾う"] },
   { slug: "claude-code-auto-mode-tsukaikata", title: "Claude Codeの「自動モード」とは？長い作業を、途中の確認を減らして進める使い方（AI導入・AIコンサルティング）", keys: ["自動モード", "オートモード", "auto mode", "確認を減らして進める"] },
   { slug: "claude-design-tsukaikata", title: "Claudeでデザインや1枚ものの資料は作れる？Claude Designの使い方（AI導入・AIコンサルティング）", keys: ["claude design", "claudeデザイン", "claude.ai/design", "claudeで1枚資料"] },
   { slug: "claude-m365-shiryo-tsukaikata", title: "Word・Excel・PowerPointの中でClaudeを使うには？資料づくりを楽にする活用方法（AI導入・AIコンサルティング）", keys: ["claude in excel", "claude in word", "claude in powerpoint", "excelの中でclaude", "powerpointの中でclaude"] },
