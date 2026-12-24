@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "claude-browser-login-secure-form", title: "Claudeのブラウザ作業でログインや暗証番号を安全に渡すには？「保存ログイン」と「セキュアフォーム」の使い方（AI導入・AIコンサルティング）", keys: ["保存ログイン", "セキュアフォーム", "claudeの保存ログイン", "ブラウザ作業でログイン"] },
   { slug: "grok-bot-slack-tsukaikata", title: "Slackで「@Bot」に仕事を頼むには？Grok Botでスレッド対応や同僚への確認を進める使い方（AI導入・AIコンサルティング）", keys: ["@bot", "slackの@bot", "slackで@bot", "アットボット"] },
   { slug: "chatgpt-dot-email-tsukaikata", title: "メールを転送するだけでAIに仕事を頼むには？ChatGPTの「dot専用メール」の使い方（AI導入・AIコンサルティング）", keys: ["dot専用メール", "dot メール", "ドット専用メール", "メールを転送してai"] },
   { slug: "grok-bot-point-and-chat", title: "画面を指さしてAIに聞くには？Grok Botの「Point and Chat」の使い方（AI導入・AIコンサルティング）", keys: ["point and chat", "ポイントアンドチャット", "画面を指さして", "画面を指してai"] },
