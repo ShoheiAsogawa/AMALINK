@@ -96,15 +96,16 @@ export default function AboutPage() {
         <section className="relative isolate flex min-h-[100dvh] items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
             <AmbientVideo
+              className="md:scale-[1.55] md:translate-x-[22%]"
               poster="/about/hero.webp"
               src="/about/hero.mp4"
               srcSm="/about/hero-sm.mp4"
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-b from-white/78 via-white/62 to-white" />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/45 via-white/30 to-white" />
           <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white to-transparent" />
 
-          <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center px-6 pt-16 pb-36 text-center md:py-24">
+          <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center px-6 pt-16 pb-36 text-center md:py-24 translate-y-[14vh] md:translate-y-[16vh]">
             <div className="relative mb-8 h-28 w-28 md:mb-10 md:h-40 md:w-40">
               <Image
                 src={`${assetBase}/logo.png`}
