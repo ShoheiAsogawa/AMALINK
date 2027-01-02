@@ -26,6 +26,7 @@ export const CONTACT_INFO =
   "お問い合わせフォーム（お問い合わせページ。項目はAIコンサルティング・ホームページ制作・システム開発・デザイン・GEO・SEO対策・その他）と、公式LINE（サイト上部メニューとページ下部の「公式LINE」ボタン）の2つ。内容が固まっていなくても相談できる。返信は通常2営業日以内。";
 
 export const COLUMN_ARTICLES = [
+  { slug: "claude-3d-builds-shisaku", title: "作りたい部品や小物の3DモデルをAIで設計するには？Claudeの「3D Builds」の使い方（AI導入・AIコンサルティング）", keys: ["3d builds", "3dモデルをaiで設計", "部品や小物の3dモデル", "3dモデルを設計"] },
   { slug: "chatgpt-sound-generation-douga", title: "動画や資料に入れる効果音やBGMをAIで作るには？ChatGPTの「サウンド生成」の使い方（AI導入・AIコンサルティング）", keys: ["サウンド生成", "効果音やbgm", "bgmをaiで作る", "効果音をaiで"] },
   { slug: "chatgpt-dot-kaigi-follow", title: "会議の内容をAIに聞きながら議事メモを残すには？ChatGPTのdotの「会議への同席」の使い方（AI導入・AIコンサルティング）", keys: ["会議への同席", "dotの会議", "議事メモを残す", "dotが会議"] },
   { slug: "claude-project-tags-riyo-kanri", title: "部署や案件ごとにAIの利用状況を把握するには？Claude Enterpriseの「プロジェクトタグ」の使い方（AI導入・AIコンサルティング）", keys: ["プロジェクトタグ", "project tags", "案件ごとにaiの利用状況", "管理コードを付けて"] },
